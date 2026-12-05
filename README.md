@@ -14,14 +14,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[chrispcm.moltora.com](https://chrispcm.moltora.com/)** |
-| **Full URL** | `https://chrispcm.moltora.com/` |
+| **Direct link** | **[chrispcm.hoilroi.top](https://chrispcm.hoilroi.top/)** |
+| **Full URL** | `https://chrispcm.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[chrispcm.moltora.com](https://chrispcm.moltora.com/)** in your browser
+1. Open **[chrispcm.hoilroi.top](https://chrispcm.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
